@@ -4,6 +4,8 @@
 
 [![GuanTou Lab](https://world.guantou.site/badge.svg?theme=dark&accent=red&lang=en&size=sm)](https://world.guantou.site/)
 
+![App Store Launch Prep preview](assets/cover.svg)
+
 A Codex skill for preparing App Store Connect launch materials. It helps an agent audit an app locally, refresh current Apple requirements from official sources, and produce bilingual App Store metadata, privacy notes, screenshot/review notes, and launch TODOs.
 
 ## What It Helps With

@@ -4,6 +4,8 @@
 
 [![罐头实验室](https://world.guantou.site/badge.svg?theme=dark&accent=red&lang=zh&size=sm)](https://world.guantou.site/)
 
+![App Store Launch Prep 介绍图](assets/cover.svg)
+
 这是一个用于准备 App Store Connect 上架材料的 Codex skill。它会帮助 agent 先阅读本地项目，再结合 Apple 官方要求，生成中英双语的商店元数据、隐私说明、截图/审核提示和发布前 TODO。
 
 ## 它适合做什么

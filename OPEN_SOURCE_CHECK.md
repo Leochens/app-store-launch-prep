@@ -11,6 +11,7 @@ Ready for initial public release.
 - License: MIT `LICENSE` added.
 - README: English and Simplified Chinese documentation added.
 - Personal brand: README files include a GuanTou Lab badge linking to `https://world.guantou.site/`.
+- Repository preview: `assets/cover.svg` added and embedded in both README files.
 - Sensitive content: searched for common token, secret, password, private-key, local-path, and credential patterns.
 - Local paths: replaced the copied `SKILL.md` helper command with a relative `scripts/check_metadata_lengths.py` path.
 - Dependencies: helper script uses Python standard library only.
