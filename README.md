@@ -19,7 +19,7 @@ A Codex skill for preparing App Store Connect launch materials. It helps an agen
 Clone this repository into your Codex skills directory:
 
 ```bash
-git clone https://github.com/Leochens/app-store-launch-prep.git ~/.codex/skills/app-store-launch-prep
+git clone https://github.com/Leochens/skill-app-store-launch-prep.git ~/.codex/skills/app-store-launch-prep
 ```
 
 Then ask Codex:

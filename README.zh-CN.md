@@ -19,7 +19,7 @@
 把仓库克隆到 Codex skills 目录：
 
 ```bash
-git clone https://github.com/Leochens/app-store-launch-prep.git ~/.codex/skills/app-store-launch-prep
+git clone https://github.com/Leochens/skill-app-store-launch-prep.git ~/.codex/skills/app-store-launch-prep
 ```
 
 然后可以这样告诉 Codex：
