@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Store Launch Prep"
+  short_description: "Prepare App Store metadata and launch docs"
+  default_prompt: "Use $app-store-launch-prep to prepare bilingual App Store Connect metadata, ASO naming, privacy notes, and launch checklist for this app."
